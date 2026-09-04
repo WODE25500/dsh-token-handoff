@@ -1,7 +1,7 @@
-﻿# dsh-token-handoff bundle patch layer.
+# dsh-token-handoff bundle patch layer.
 # One bundled skill (skills/handoff/SKILL.md); the skill-filesystem provider
 # collects a bundle's skills/ dir into the bundled skill root at install time.
 # No runtime tools are injected.
 - insert:
     - id: token-handoff
-      name: './src/index.js'
+      name: 'dsh-token-handoff'
